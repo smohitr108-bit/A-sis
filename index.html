@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="theme-color" content="#050816" />
+  <title>A Special Gift For ARVI 💜 | By MOHIT SHARMA</title>
+  <!-- Google Fonts for clean futuristic typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Starfield & Particle Canvas -->
+  <canvas id="bgCanvas" aria-hidden="true"></canvas>
+
+  <!-- Subtle Floating Holographic Orbs -->
+  <div class="ambient-glow glow-cyan" aria-hidden="true"></div>
+  <div class="ambient-glow glow-violet" aria-hidden="true"></div>
+
+  <!-- Top Floating Navigation / Controls -->
+  <header class="top-bar" id="topBar">
+    <div class="brand-badge">
+      <span class="pulse-dot" aria-hidden="true"></span>
+      <span>FOR ARVI • SCHOOL SISTER EDITION</span>
+    </div>
+    <div class="top-controls">
+      <button type="button" id="audioToggleBtn" class="control-btn" aria-label="Toggle background ambience sound" aria-pressed="false">
+        <span id="audioIcon" aria-hidden="true">🔇</span>
+        <span id="audioLabel">Sound Off</span>
+      </button>
+      <button type="button" id="resetBtn" class="control-btn control-btn-secondary" aria-label="Replay welcome screen">
+        <span aria-hidden="true">↺</span>
+        <span>Replay</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==================== 1. WELCOME OVERLAY SCREEN ==================== -->
+  <section id="welcomeScreen" class="welcome-screen" aria-label="Welcome Surprise Screen">
+    <div class="welcome-card glass-panel">
+      <div class="holo-tag">HOLOGRAPHIC GIFT TRANSMISSION</div>
+
+      <!-- Interactive 3D CSS Gift Box -->
+      <div class="gift-stage" id="welcomeGiftStage" role="button" tabindex="0" aria-label="Interactive 3D holographic gift box">
+        <div class="gift-box-3d" id="welcomeGiftBox">
+          <div class="gift-lid">
+            <div class="lid-top"></div>
+            <div class="lid-front"></div>
+            <div class="lid-back"></div>
+            <div class="lid-left"></div>
+            <div class="lid-right"></div>
+            <div class="ribbon-bow">
+              <span class="bow-loop left"></span>
+              <span class="bow-loop right"></span>
+              <span class="bow-knot"></span>
+            </div>
+          </div>
+          <div class="gift-base">
+            <div class="face front"></div>
+            <div class="face back"></div>
+            <div class="face left"></div>
+            <div class="face right"></div>
+            <div class="face bottom"></div>
+            <div class="box-core-light"></div>
+          </div>
+        </div>
+        <div class="holo-ring" aria-hidden="true"></div>
+      </div>
+
+      <h1 class="welcome-title">A SPECIAL GIFT FOR <span class="gradient-text">ARVI</span> 💜</h1>
+      <p class="welcome-subtitle">Created with love by <strong>MOHIT SHARMA</strong></p>
+      <p class="welcome-note">A small digital surprise for the best school sister &amp; teammate.</p>
+
+      <button type="button" id="openSurpriseBtn" class="primary-cta">
+        <span>OPEN YOUR SURPRISE ✨</span>
+        <span class="btn-sheen" aria-hidden="true"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ==================== 2. MAIN EXPERIENCE CONTENT ==================== -->
+  <main id="mainExperience" class="main-experience hidden" aria-hidden="true">
+    <!-- Hero Section -->
+    <section class="hero-section reveal-on-scroll">
+      <div class="hero-container">
+        <div class="hero-text">
+          <span class="section-eyebrow">SCHOOL SISTER APPRECIATION</span>
+          <h2 class="hero-heading">ARVI, YOU ARE AN AMAZING SISTER! 💜</h2>
+          <p class="hero-lead">
+            From school hallways and shared laughs to encouraging each other during busy exam days—having a school sister like you makes every day brighter, funnier, and way more memorable.
+          </p>
+          <div class="hero-meta">
+            <span class="meta-pill">🎒 School Days &amp; Memories</span>
+            <span class="meta-pill">✨ Always Got Your Back</span>
+          </div>
+        </div>
+
+        <!-- Glowing 3D-Style Heart Hologram -->
+        <div class="heart-holo-wrapper" aria-label="Glowing 3D holographic heart">
+          <div class="holo-pedestal"></div>
+          <div class="heart-3d-container" id="interactiveHeart" role="button" tabindex="0" title="Tap for a burst of sparkles!">
+            <div class="heart-layer layer-back"></div>
+            <div class="heart-layer layer-mid"></div>
+            <div class="heart-layer layer-front"></div>
+          </div>
+          <p class="tap-hint">Tap the holographic heart ✨</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sister Appreciation Cards -->
+    <section class="cards-section reveal-on-scroll" aria-labelledby="cardsHeading">
+      <div class="section-header">
+        <span class="section-eyebrow">WHY YOU'RE AWESOME</span>
+        <h3 id="cardsHeading" class="section-title">Little Things That Make You Special</h3>
+      </div>
+
+      <div class="cards-grid">
+        <article class="glass-card appreciate-card">
+          <div class="card-icon" aria-hidden="true">🎒</div>
+          <h4>Best School-Day Vibes</h4>
+          <p>
+            Whether it’s quick chats between classes, sharing notes, or laughing over random school jokes, you turn ordinary school days into the best memories.
+          </p>
+        </article>
+
+        <article class="glass-card appreciate-card">
+          <div class="card-icon" aria-hidden="true">🌟</div>
+          <h4>Always Supportive &amp; Kind</h4>
+          <p>
+            You listen without judging, cheer for every small win, and bring calm, positive energy whenever things feel stressful.
+          </p>
+        </article>
+
+        <article class="glass-card appreciate-card">
+          <div class="card-icon" aria-hidden="true">🛡️</div>
+          <h4>A Sister Bond Like Family</h4>
+          <p>
+            Even though we met through school, the respect, trust, and care we share feels just like real family.
+          </p>
+        </article>
+
+        <article class="glass-card appreciate-card">
+          <div class="card-icon" aria-hidden="true">🚀</div>
+          <h4>Future Star in the Making</h4>
+          <p>
+            You have the talent, focus, and heart to achieve huge things ahead. Keep shining and believing in yourself every single day!
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Interactive Virtual Gift Box Section -->
+    <section class="gift-reveal-section reveal-on-scroll" aria-labelledby="giftSectionHeading">
+      <div class="glass-panel gift-reveal-panel">
+        <span class="section-eyebrow">INTERACTIVE CAPSULE</span>
+        <h3 id="giftSectionHeading" class="section-title">Tap to Unlock Your Hidden Note</h3>
+        <p class="section-desc">
+          Tap the holographic capsule below to open a special message saved just for you.
+        </p>
+
+        <div class="capsule-stage">
+          <button type="button" id="capsuleBtn" class="capsule-box" aria-expanded="false" aria-controls="secretMessageCard">
+            <span class="capsule-lid" id="capsuleLid">🎁</span>
+            <span class="capsule-label" id="capsuleLabel">TAP TO OPEN CAPSULE</span>
+          </button>
+        </div>
+
+        <div id="secretMessageCard" class="secret-message-card" hidden>
+          <div class="secret-badge">✨ UNLOCKED FOR ARVI</div>
+          <p class="secret-text">
+            "Thank you for being the kind of school sister anyone would be lucky to have—helpful, genuine, funny, and always encouraging. Whenever you need help with studies, projects, or just someone to talk to, your brother <strong>MOHIT SHARMA</strong> is always in your corner!"
+          </p>
+          <button type="button" id="celebrateAgainBtn" class="secondary-cta">
+            Send More Sparkles ✨
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal Letter from MOHIT SHARMA -->
+    <section class="letter-section reveal-on-scroll" aria-labelledby="letterHeading">
+      <div class="glass-panel letter-panel">
+        <div class="letter-header">
+          <span class="section-eyebrow">PERSONAL NOTE</span>
+          <h3 id="letterHeading" class="section-title">A Letter From Your Brother</h3>
+        </div>
+
+        <div class="letter-body">
+          <p>Dear <strong>ARVI</strong>,</p>
+          <p>
+            I wanted to build something unique for you—not just a simple text message, but a small digital world crafted from scratch to remind you how much I appreciate having you as my school sister.
+          </p>
+          <p>
+            School life goes by so fast, with classes, exams, and busy schedules, yet the best part of it all is having a sister like you to share laughs with, celebrate achievements, and support each other through every challenge.
+          </p>
+          <p>
+            Stay curious, stay kind, keep smiling, and never forget that you are capable of achieving every dream you set your mind to.
+          </p>
+          <div class="letter-signature">
+            <span>With respect and best wishes always,</span>
+            <strong>MOHIT SHARMA</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Memorable Final Screen -->
+    <footer class="final-section reveal-on-scroll">
+      <div class="final-card glass-panel">
+        <div class="final-heart" aria-hidden="true">💜</div>
+        <blockquote class="final-quote">
+          "No matter how far life takes us, you will always be my wonderful sister."
+        </blockquote>
+        <p class="final-credit">
+          Designed &amp; Coded with love for <strong>ARVI</strong> by <strong>MOHIT SHARMA</strong>
+        </p>
+        <button type="button" id="footerReplayBtn" class="secondary-cta">
+          Experience Surprise Again ✨
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Floating Particles Container for Click Bursts -->
+  <div id="burstLayer" class="burst-layer" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
